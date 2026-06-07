@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data volumes
+notebook_data/
+surreal_data/
+
+# Local outputs
+comparative_analysis.md
+
+# Large model and asset files
+*.bin
+*.onnx
+*.pth
+*.h5
+*.model
+*.gguf
+*.tar
+*.gz
+*.zip
